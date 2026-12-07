@@ -1,0 +1,30 @@
+{
+  "//": "專案層 MCP 設定。用 Claude Code 打開這個資料夾時會問你是否啟用；啟用後輸入 /mcp 應該看到 chrome-devtools。它讓 AI 能自己打開 http://localhost:5180、操作遊戲、讀 console、截圖。",
+  "//windows-mac": "Windows 的 npx 是 npx.cmd，必須用 cmd /c 才能啟動，所以分成兩組：Windows 用 chrome-devtools，Mac／Linux 用 chrome-devtools-mac。每台電腦只會有一組連得上，另一組顯示失敗是正常的，不影響使用。",
+  "//version": "版本固定為 1.15.0（已測試可啟動），避免 @latest 每次抓到不同版本。-y 讓 npx 第一次下載時不用等人確認。需要電腦已安裝 Node.js 與 Chrome，第一次啟動要連網。",
+  "//memory": "memory 是 MCP 官方參考伺服器（modelcontextprotocol/servers）的 Memory MCP：用知識圖譜（實體、關係、觀察）讓 AI 跨對話記住事情。同樣分 Windows（memory）與 Mac／Linux（memory-mac）兩組，版本固定 2.2.3。記憶檔存在使用者家目錄的 gyoza-memory.jsonl（不放在 npx 快取裡，清快取也不會不見）。",
+  "mcpServers": {
+    "chrome-devtools": {
+      "type": "stdio",
+      "command": "cmd",
+      "args": ["/c", "npx", "-y", "chrome-devtools-mcp@1.15.0"]
+    },
+    "chrome-devtools-mac": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "chrome-devtools-mcp@1.15.0"]
+    },
+    "memory": {
+      "type": "stdio",
+      "command": "cmd",
+      "args": ["/c", "npx", "-y", "@modelcontextprotocol/server-memory@2.2.3"],
+      "env": { "MEMORY_FILE_PATH": "${USERPROFILE}\\gyoza-memory.jsonl" }
+    },
+    "memory-mac": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-memory@2.2.3"],
+      "env": { "MEMORY_FILE_PATH": "${HOME}/gyoza-memory.jsonl" }
+    }
+  }
+}

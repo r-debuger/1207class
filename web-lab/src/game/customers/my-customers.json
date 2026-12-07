@@ -1,0 +1,98 @@
+[
+  {
+    "name": "加班工程師阿哲",
+    "intro": "下班只想吃飽的工程師",
+    "budget": 110,
+    "wants": ["招牌鍋貼", "紅茶"],
+    "hates": null,
+    "days": [1, 2, 3, 4, 5],
+    "count": 10,
+    "lines": {
+      "bought": "今天的加班能量補滿了！",
+      "hated_on_menu": "我還是換一家好了。",
+      "not_on_menu": "招牌鍋貼沒賣？好失望。",
+      "sold_out": "賣完了？我加班太晚了…",
+      "too_expensive": "這價錢我下次再來。"
+    }
+  },
+  {
+    "name": "大學生小芸",
+    "intro": "預算有限的素食系學生",
+    "budget": 70,
+    "wants": ["韭菜鍋貼"],
+    "hates": "酸辣湯",
+    "days": [1, 2, 3, 4, 5],
+    "count": 8,
+    "lines": {
+      "bought": "韭菜鍋貼好香，讚！",
+      "hated_on_menu": "有酸辣湯味，我先走了。",
+      "not_on_menu": "沒有韭菜的嗎？可惜。",
+      "sold_out": "韭菜賣完了，下次早點來。",
+      "too_expensive": "學生錢包撐不住啦。"
+    }
+  },
+  {
+    "name": "高中生阿凱",
+    "intro": "放學肚子餓的高中生",
+    "budget": 80,
+    "wants": ["玉米鍋貼", "豆漿"],
+    "hates": null,
+    "days": [1, 2, 3, 4, 5],
+    "count": 8,
+    "lines": {
+      "bought": "玉米鍋貼最棒了！",
+      "hated_on_menu": "呃，我不太想進去。",
+      "not_on_menu": "沒有玉米的喔？好吧。",
+      "sold_out": "玉米的賣完了，可惡！",
+      "too_expensive": "零用錢不夠，下次吧。"
+    }
+  },
+  {
+    "name": "晨跑王阿姨",
+    "intro": "運動完來喝豆漿的阿姨",
+    "budget": 40,
+    "wants": ["豆漿"],
+    "hates": "紅茶",
+    "days": [1, 3, 5],
+    "count": 5,
+    "lines": {
+      "bought": "運動完喝豆漿最舒服。",
+      "hated_on_menu": "紅茶味太重，我不進去。",
+      "not_on_menu": "沒豆漿？那我回家喝。",
+      "sold_out": "豆漿賣完啦？真可惜。",
+      "too_expensive": "豆漿怎麼這麼貴啦！"
+    }
+  },
+  {
+    "name": "躲雨外送員阿豪",
+    "intro": "下雨天進來躲雨的外送員",
+    "budget": 90,
+    "wants": ["酸辣湯", "招牌鍋貼"],
+    "hates": null,
+    "days": [2],
+    "count": 6,
+    "lines": {
+      "bought": "熱湯下肚，又能跑單了！",
+      "hated_on_menu": "算了，我去別家躲雨。",
+      "not_on_menu": "沒有熱湯喔？好冷…",
+      "sold_out": "湯賣完了？我晚了一步。",
+      "too_expensive": "跑一單才賺多少啊…"
+    }
+  },
+  {
+    "name": "美食部落客Mia",
+    "intro": "專門來拍照打卡的部落客",
+    "budget": 150,
+    "wants": ["玉米鍋貼", "酸辣湯"],
+    "hates": "韭菜鍋貼",
+    "days": [3, 4, 5],
+    "count": 4,
+    "lines": {
+      "bought": "好拍又好吃，五星推薦！",
+      "hated_on_menu": "韭菜味太重，不拍了。",
+      "not_on_menu": "沒有玉米鍋貼？好可惜。",
+      "sold_out": "賣完了？那我改天再來。",
+      "too_expensive": "這價位我得想一想。"
+    }
+  }
+]
